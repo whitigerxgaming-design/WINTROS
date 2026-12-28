@@ -7,17 +7,17 @@ public HTTPS link.
 
 ## Install
 
-    git clone https://github.com/<you>/vpsos.git
-    cd vpsos && sudo ./install.sh
+    git clone https://github.com/whitigerxgaming-design/WINTROS.git
+    cd WINTROS && sudo ./install.sh
 
 ## Use
 
-    sudo vpsos start --os ubuntu --public
-    sudo vpsos start --os kali            # LAN/port only
-    sudo vpsos list
-    sudo vpsos stop ubuntu-ab12
-    sudo vpsos rm   ubuntu-ab12
-    sudo vpsos panel                      # web UI :8080
+    sudo WINTROS start --os ubuntu --public
+    sudo WINTROS start --os kali            # LAN/port only
+    sudo WINTROS list
+    sudo WINTROS stop ubuntu-ab12
+    sudo WINTROS rm   ubuntu-ab12
+    sudo WINTROS panel                      # web UI :8080
 
 ## Requirements
 
